@@ -250,7 +250,16 @@ Mapping detections to MITRE is not just a checkbox. Understanding that T1046 is 
 
 **Key finding:** Wazuh rootcheck detected a trojaned version of `/usr/bin/diff` on the endpoint — a real malware indicator. Alert fired 8 times, mapped to GDPR IV_35.7.d and PCI DSS 10.6.1 compliance frameworks.
 
----
+### Security Alerts — Multiple Trojaned Binaries Detected (July 2, 2026)
+![Security Alerts July 2](./security-alerts-july2.png)
+
+### Trojaned Binary Detection — /usr/bin/passwd and /bin/diff (Rule 510)
+![Trojan passwd Detection](./trojan-passwd-detection.png)
+
+### MITRE ATT&CK Module in Wazuh Dashboard
+![MITRE ATT&CK Module](./mitre-attck-module.png)
+
+**Additional findings (July 2, 2026):** Wazuh rootcheck detected trojaned versions of multiple critical system binaries including `/bin/passwd`, `/usr/bin/passwd`, `/bin/chfn`, `/bin/chsh`, `/bin/diff`, and `/usr/bin/diff`. All detections mapped to GDPR IV_35.7.d and PCI DSS 10.6.1 compliance frameworks. Rule 510 fired 6 times across separate binaries indicating a systematic compromise of system utilities.
 
 ## Tools Used
 
