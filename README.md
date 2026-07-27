@@ -1,6 +1,6 @@
 # SOC Home Lab: Threat Detection and Incident Investigation
 
-**Environment:** Wazuh SIEM | Kali Linux | Windows 11 | Sysmon | Microsoft Defender for Endpoint  
+**Environment:** Wazuh SIEM | Kali Linux | Windows 11 | Microsoft Defender for Endpoint  
 **Focus:** Blue Team | Alert Triage | MITRE ATT&CK Mapping | Incident Investigation  
 **Status:** Active — continuously updated
 
@@ -34,9 +34,9 @@ The lab is built on VMware Workstation running on a Windows 11 host machine. Kal
 |   Kali Linux (VMware)     |          |   Windows 11 Host         |
 |                           |          |                           |
 |   Wazuh Manager           |<-------->|   Wazuh Agent (whiplash)  |
-|   Wazuh Dashboard         |          |   Sysmon                  |
-|   IP: 192.168.31.131      |          |   Microsoft Defender XDR  |
-|                           |          |   IP: 192.168.31.1        |
+|   Wazuh Dashboard         |          | Microsoft Defender XDR    |
+|   IP: 192.168.31.131      |          |   IP: 192.168.31.1        |
+|                           |          |                           |
 +---------------------------+          +---------------------------+
           |
           | Attack simulation
@@ -53,7 +53,6 @@ The lab is built on VMware Workstation running on a Windows 11 host machine. Kal
 
 **Components:**
 - **Wazuh SIEM** : centralised log collection, rule-based detection, alert dashboard
-- **Sysmon** : Windows endpoint telemetry including process creation, network connections, file changes
 - **Microsoft Defender for Endpoint** : EDR telemetry correlated alongside SIEM alerts
 - **Kali Linux** : attack simulation platform for generating realistic security events
 
@@ -78,16 +77,6 @@ Agent details visible in Wazuh dashboard:
 - OS: Microsoft Windows 11 Pro 10.0.26200
 - Agent version: v4.7.5
 - Status: Active
-
-### Sysmon Configuration
-Sysmon was deployed on the Windows 11 endpoint using the SwiftOnSecurity configuration, enabling detailed telemetry for:
-- Process creation and termination (Event ID 1)
-- Network connections (Event ID 3)
-- File creation (Event ID 11)
-- Registry modifications (Event ID 13)
-- PowerShell execution (Event ID 4104)
-
----
 
 ## Attack Simulations
 
